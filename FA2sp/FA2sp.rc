@@ -1,0 +1,315 @@
+#include <Windows.h>
+
+129 ACCELERATORS
+BEGIN
+    "A",            40104,                  VIRTKEY, CONTROL, NOINVERT
+    "C",            57634,                  VIRTKEY, CONTROL, NOINVERT
+    "X",            40166,                  VIRTKEY, CONTROL, NOINVERT
+    "F",            40115,                  VIRTKEY, CONTROL, NOINVERT
+    "L",            40105,                  VIRTKEY, CONTROL, NOINVERT
+    "V",            57637,                  VIRTKEY, CONTROL, NOINVERT
+    "Y",            57644,                  VIRTKEY, CONTROL, NOINVERT
+    "Z",            57643,                  VIRTKEY, CONTROL, NOINVERT
+    "N",            57600,                  VIRTKEY, CONTROL, NOINVERT
+    "O",            40001,                  VIRTKEY, CONTROL, NOINVERT
+    "S",            57603,                  VIRTKEY, CONTROL, NOINVERT
+    "S",            40002,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    VK_F12,         40025,                  VIRTKEY, NOINVERT
+    "M",            40040,                  VIRTKEY, CONTROL, NOINVERT
+    "B",            40036,                  VIRTKEY, CONTROL, NOINVERT
+    "P",            40038,                  VIRTKEY, CONTROL, NOINVERT
+    "U",            40043,                  VIRTKEY, CONTROL, NOINVERT
+    "H",            40039,                  VIRTKEY, CONTROL, NOINVERT
+    "R",            40151,                  VIRTKEY, CONTROL, NOINVERT
+    "R",            40165,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    "A",            40164,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    "P",            40162,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    "G",            40042,                  VIRTKEY, CONTROL, NOINVERT
+    "T",            40139,                  VIRTKEY, CONTROL, NOINVERT
+    "C",            40150,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    "C",            40155,                  VIRTKEY, ALT, CONTROL, NOINVERT
+    "R",            40168,                  VIRTKEY, ALT, CONTROL, NOINVERT
+    "S",            40158,                  VIRTKEY, ALT, CONTROL, NOINVERT
+    "E",            40138,                  VIRTKEY, CONTROL, NOINVERT
+    "J",            40156,                  VIRTKEY, CONTROL, NOINVERT
+    "K",            40048,                  VIRTKEY, CONTROL, NOINVERT
+    "Q",            40160,                  VIRTKEY, CONTROL, NOINVERT
+    "M",            40037,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    "I",            40154,                  VIRTKEY, CONTROL, NOINVERT
+    VK_F5,          40053,                  VIRTKEY, NOINVERT
+    VK_F6,          40054,                  VIRTKEY, NOINVERT
+    VK_F7,          40064,                  VIRTKEY, NOINVERT
+    VK_F8,          40065,                  VIRTKEY, NOINVERT
+    VK_F9,          40066,                  VIRTKEY, NOINVERT
+    VK_F10,         40072,                  VIRTKEY, NOINVERT
+    VK_F11,         40071,                  VIRTKEY, NOINVERT
+    VK_F3,          40092,                  VIRTKEY, NOINVERT
+    VK_F4,          40093,                  VIRTKEY, NOINVERT
+    "W",            40161,                  VIRTKEY, CONTROL, NOINVERT
+    VK_F2,          30107,                  VIRTKEY, NOINVERT
+    VK_F1,          40167,                  VIRTKEY, NOINVERT
+    "F",            40134,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    "T",            40137,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+    "0",            30050,                  VIRTKEY, CONTROL, NOINVERT
+    VK_ADD,         30053,                  VIRTKEY, CONTROL, NOINVERT
+    VK_SUBTRACT,    30052,                  VIRTKEY, CONTROL, NOINVERT
+    VK_OEM_PLUS,    30053,                  VIRTKEY, CONTROL, NOINVERT
+    VK_OEM_MINUS,   30052,                  VIRTKEY, CONTROL, NOINVERT
+    VK_OEM_4,   	30054,                  VIRTKEY, NOINVERT
+    VK_OEM_6,   	30055,                  VIRTKEY, NOINVERT
+	"D",   			30056,                  VIRTKEY, CONTROL, NOINVERT
+    "5",            30008,                  VIRTKEY, CONTROL, NOINVERT
+    "6",            30009,                  VIRTKEY, CONTROL, NOINVERT
+    "7",            30010,                  VIRTKEY, CONTROL, NOINVERT
+    "1",            30000,                  VIRTKEY, CONTROL, NOINVERT
+    "2",            30001,                  VIRTKEY, CONTROL, NOINVERT
+    "3",            30002,                  VIRTKEY, CONTROL, NOINVERT
+    "4",            30003,                  VIRTKEY, CONTROL, NOINVERT
+    "8",            30004,                  VIRTKEY, CONTROL, NOINVERT
+    "0",            30005,                  VIRTKEY, ALT, NOINVERT
+    "1",            30006,                  VIRTKEY, ALT, NOINVERT
+    "2",            30011,                  VIRTKEY, ALT, NOINVERT
+    "3",            30007,                  VIRTKEY, ALT, NOINVERT
+    "4",            30012,                  VIRTKEY, ALT, NOINVERT 
+    "5",            30021,                  VIRTKEY, ALT, NOINVERT
+	"6",            30014,                  VIRTKEY, ALT, NOINVERT
+	"7",            30022,                  VIRTKEY, ALT, NOINVERT
+	"8",            30023,                  VIRTKEY, ALT, NOINVERT
+	"9",			30024,                  VIRTKEY, ALT, NOINVERT
+	VK_NUMPAD0,		30025,                  VIRTKEY, ALT, NOINVERT
+    "9",            30013,                  VIRTKEY, CONTROL, NOINVERT
+	//"Q",            40131,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+	//"W",            40132,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+	VK_DELETE,      40136,                  VIRTKEY, NOINVERT
+	"O",            40018,                  VIRTKEY, SHIFT, CONTROL, NOINVERT
+END
+
+1100 TOOLBAR 16, 16
+BEGIN
+    BUTTON      57600 // new map
+    BUTTON      40001 // open map
+    BUTTON      57603 // save map
+	SEPARATOR
+	BUTTON      40053 // raise ground
+    BUTTON      40054 // lower ground
+    BUTTON      40064 // flatten ground
+    BUTTON      40062 // raise single tile
+    BUTTON      40063 // lower single tile
+	SEPARATOR
+	BUTTON      40065 // hide tile set
+    BUTTON      40066 // show all tile sets
+    BUTTON      40072 // hide single tile
+    BUTTON      40071 // show all tiles
+	SEPARATOR
+    BUTTON      40115 // frame mode
+    BUTTON      40085 // 2d mode
+	SEPARATOR
+    BUTTON      40092 // cliff front
+    BUTTON      40093 // cliff back
+	SEPARATOR
+	BUTTON      40096 // auto create shore
+    BUTTON      40152 // auto create LAT
+    BUTTON      40153 // smoothen water
+END
+
+1101 TOOLBAR 16, 16
+BEGIN
+	BUTTON      30105 // delete objects
+    BUTTON      30104 // erase overlay
+    BUTTON      30106 // object info
+    BUTTON      40163 // distance ruler
+	SEPARATOR
+    BUTTON      30100 // Building property brush
+    BUTTON      30101 // Infantry property brush
+    BUTTON      30102 // Vehicle property brush
+    BUTTON      30103 // Aircraft property brush
+    BUTTON      30109 // Techno property brush
+	SEPARATOR
+	BUTTON      30107 // minimap
+    BUTTON      30111 // object view floating
+    BUTTON      30112 // tile browser floating
+    BUTTON      40159 // object view cameo
+    BUTTON      40123 // building outline
+    BUTTON      40104 // disable auto shore
+    BUTTON      40105 // disable auto LAT
+    BUTTON      30110 // disable auto connect wall
+	SEPARATOR
+    BUTTON      40134 // global search
+    BUTTON      30108 // terrain generator
+    BUTTON      40165 // map renderer
+    BUTTON      40158 // lua script console
+    BUTTON      40004 // settings
+    BUTTON      40162 // preferences
+    BUTTON      40022 // tip of the day
+END
+
+1102 TOOLBAR 16, 16
+BEGIN
+
+	BUTTON		30050   // Reset Default  
+	SEPARATOR                                    
+	BUTTON		30000   // Structures 
+	BUTTON		30001   // Infantries
+	BUTTON		30002   // Units
+	BUTTON		30003   // Aircrafts
+	SEPARATOR                                    
+	BUTTON 		30008   // Overlays
+	BUTTON 		30009   // Terrains
+	BUTTON 		30010   // Smudges
+	SEPARATOR                                    
+	BUTTON 		30004   // Basenodes
+	BUTTON 		30013   // Basenode Index
+	BUTTON 		30005   // Waypoints	
+	BUTTON 		30006   // Celltags
+	BUTTON 		30011   // Tubes	
+	SEPARATOR                                    
+	BUTTON 		30007   // MoneyOnMap	
+	BUTTON 		30012   // Bounds
+	BUTTON 		30021   // Veterancy	
+	BUTTON 		30014   // Rock Cells 	
+	BUTTON 		30022   // Shadows	
+	BUTTON 		30023   // AlphaImages
+	BUTTON 		30024   // Annotations
+	BUTTON 		30025   // Damage Fires
+END
+
+101 RT_MANIFEST "FA2sp.manifest"
+1001 BITMAP "Resources/annotation.bmp"
+1002 BITMAP "Resources/default_cameo.bmp"
+1003 BITMAP "Resources/waypoint.bmp"
+1004 BITMAP "Resources/celltag.bmp"
+1005 BITMAP "Resources/tunnel.bmp"
+1006 BITMAP "Resources/brush.bmp"
+1007 BITMAP "Resources/annotationcameo.bmp"
+1008 BITMAP "Resources/search.bmp"
+1009 BITMAP "Resources/multiselect.bmp"
+1010 BITMAP "Resources/node.bmp"
+1011 BITMAP "Resources/delete.bmp"
+1012 BITMAP "Resources/connected.bmp"
+1013 BITMAP "Resources/tile.bmp"
+1014 BITMAP "Resources/house.bmp"
+1015 BITMAP "Resources/infantry.bmp"
+1016 BITMAP "Resources/aircraft.bmp"
+1017 BITMAP "Resources/unit.bmp"
+1018 BITMAP "Resources/building.bmp"
+1019 BITMAP "Resources/terrain.bmp"
+1020 BITMAP "Resources/smudge.bmp"
+1021 BITMAP "Resources/overlay.bmp"
+1022 BITMAP "Resources/player.bmp"
+1150 BITMAP "Resources/target.bmp"
+1151 BITMAP "Resources/scrollcursor.bmp"
+1152 BITMAP "Resources/sizens.bmp"
+1153 BITMAP "Resources/sizewe.bmp"
+1154 BITMAP "Resources/sizenwse.bmp"
+1155 BITMAP "Resources/sizeswne.bmp"
+
+// Object Browser cameo icons -- 48px
+2002 BITMAP "Resources/default_cameo_48.bmp"
+2003 BITMAP "Resources/waypoint_48.bmp"
+2004 BITMAP "Resources/celltag_48.bmp"
+2005 BITMAP "Resources/tunnel_48.bmp"
+2006 BITMAP "Resources/brush_48.bmp"
+2007 BITMAP "Resources/annotationcameo_48.bmp"
+2008 BITMAP "Resources/search_48.bmp"
+2009 BITMAP "Resources/multiselect_48.bmp"
+2010 BITMAP "Resources/node_48.bmp"
+2011 BITMAP "Resources/delete_48.bmp"
+2012 BITMAP "Resources/connected_48.bmp"
+2013 BITMAP "Resources/tile_48.bmp"
+2014 BITMAP "Resources/house_48.bmp"
+2015 BITMAP "Resources/infantry_48.bmp"
+2016 BITMAP "Resources/aircraft_48.bmp"
+2017 BITMAP "Resources/unit_48.bmp"
+2018 BITMAP "Resources/building_48.bmp"
+2019 BITMAP "Resources/terrain_48.bmp"
+2020 BITMAP "Resources/smudge_48.bmp"
+2021 BITMAP "Resources/overlay_48.bmp"
+2022 BITMAP "Resources/player_48.bmp"
+
+// Object Browser cameo icons -- 64px
+3002 BITMAP "Resources/default_cameo_64.bmp"
+3003 BITMAP "Resources/waypoint_64.bmp"
+3004 BITMAP "Resources/celltag_64.bmp"
+3005 BITMAP "Resources/tunnel_64.bmp"
+3006 BITMAP "Resources/brush_64.bmp"
+3007 BITMAP "Resources/annotationcameo_64.bmp"
+3008 BITMAP "Resources/search_64.bmp"
+3009 BITMAP "Resources/multiselect_64.bmp"
+3010 BITMAP "Resources/node_64.bmp"
+3011 BITMAP "Resources/delete_64.bmp"
+3012 BITMAP "Resources/connected_64.bmp"
+3013 BITMAP "Resources/tile_64.bmp"
+3014 BITMAP "Resources/house_64.bmp"
+3015 BITMAP "Resources/infantry_64.bmp"
+3016 BITMAP "Resources/aircraft_64.bmp"
+3017 BITMAP "Resources/unit_64.bmp"
+3018 BITMAP "Resources/building_64.bmp"
+3019 BITMAP "Resources/terrain_64.bmp"
+3020 BITMAP "Resources/smudge_64.bmp"
+3021 BITMAP "Resources/overlay_64.bmp"
+3022 BITMAP "Resources/player_64.bmp"
+
+128 BITMAP "Resources/toolbar.bmp"
+1023 BITMAP "Resources/data_waypoint.bmp"
+1024 BITMAP "Resources/data_celltag.bmp"
+1025 BITMAP "Resources/toolbarori.bmp"
+225 BITMAP "Resources/toolbar_2.bmp"
+264 BITMAP "Resources/toolbar_3.bmp"
+1026 BITMAP "Resources/toolbar_2ori.bmp"
+1027 BITMAP "Resources/toolbar_3ori.bmp"
+1028 BITMAP "Resources/checkbox.bmp"
+1029 BITMAP "Resources/radiochecked.bmp"
+1030 BITMAP "Resources/radiounchecked.bmp"
+1031 BITMAP "Resources/radiocheckedhover.bmp"
+1032 BITMAP "Resources/radiouncheckedhover.bmp"
+
+// Dark mode checkbox/radio -- 24px
+1038 BITMAP "Resources/checkbox_24.bmp"
+1039 BITMAP "Resources/radiochecked_24.bmp"
+1040 BITMAP "Resources/radiounchecked_24.bmp"
+1041 BITMAP "Resources/radiocheckedhover_24.bmp"
+1042 BITMAP "Resources/radiouncheckedhover_24.bmp"
+
+// Dark mode checkbox/radio -- 32px
+1048 BITMAP "Resources/checkbox_32.bmp"
+1049 BITMAP "Resources/radiochecked_32.bmp"
+1050 BITMAP "Resources/radiounchecked_32.bmp"
+1051 BITMAP "Resources/radiocheckedhover_32.bmp"
+1052 BITMAP "Resources/radiouncheckedhover_32.bmp"
+
+// Dark mode checkbox/radio -- 48px
+1058 BITMAP "Resources/checkbox_48.bmp"
+1059 BITMAP "Resources/radiochecked_48.bmp"
+1060 BITMAP "Resources/radiounchecked_48.bmp"
+1061 BITMAP "Resources/radiocheckedhover_48.bmp"
+1062 BITMAP "Resources/radiouncheckedhover_48.bmp"
+
+1033 BITMAP "Resources/toolbar_D.bmp"
+1034 BITMAP "Resources/toolbar_D_2.bmp"
+1035 BITMAP "Resources/toolbar_D_3.bmp"
+1036 BITMAP "Resources/property_mark.bmp"
+1037 BITMAP "Resources/didyouknow.bmp"
+1110 BITMAP "Resources/toolbarA.bmp"
+1111 BITMAP "Resources/toolbarC.bmp"
+1112 BITMAP "Resources/toolbarD.bmp"
+1113 BITMAP "Resources/toolbarA_dark.bmp"
+1114 BITMAP "Resources/toolbarC_dark.bmp"
+1115 BITMAP "Resources/toolbarD_dark.bmp"
+1116 BITMAP "Resources/toolbarA_24.bmp"
+1117 BITMAP "Resources/toolbarC_24.bmp"
+1118 BITMAP "Resources/toolbarD_24.bmp"
+1119 BITMAP "Resources/toolbarA_dark_24.bmp"
+1120 BITMAP "Resources/toolbarC_dark_24.bmp"
+1121 BITMAP "Resources/toolbarD_dark_24.bmp"
+1122 BITMAP "Resources/toolbarA_32.bmp"
+1123 BITMAP "Resources/toolbarC_32.bmp"
+1124 BITMAP "Resources/toolbarD_32.bmp"
+1125 BITMAP "Resources/toolbarA_dark_32.bmp"
+1126 BITMAP "Resources/toolbarC_dark_32.bmp"
+1127 BITMAP "Resources/toolbarD_dark_32.bmp"
+1128 BITMAP "Resources/toolbarA_48.bmp"
+1129 BITMAP "Resources/toolbarC_48.bmp"
+1130 BITMAP "Resources/toolbarD_48.bmp"
+1131 BITMAP "Resources/toolbarA_dark_48.bmp"
+1132 BITMAP "Resources/toolbarC_dark_48.bmp"
+1133 BITMAP "Resources/toolbarD_dark_48.bmp"

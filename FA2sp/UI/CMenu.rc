@@ -1,0 +1,202 @@
+#include <Windows.h>
+
+129 MENU
+LANGUAGE LANG_GERMAN, SUBLANG_GERMAN
+{
+POPUP "File"
+{
+	MENUITEM "New\tCtrl+N",  57600
+	MENUITEM SEPARATOR
+	MENUITEM "Open\tCtrl+O",  40001
+	MENUITEM "Re-Open\tCtrl+Shift+O",  40018
+	MENUITEM SEPARATOR
+	MENUITEM "Save\tCtrl+S",  57603
+	MENUITEM "Save as\tCtrl+Shift+S",  40002
+	MENUITEM "Quick save\tF1",  40167
+	MENUITEM SEPARATOR
+	MENUITEM "Check map\tF12",  40025
+	MENUITEM SEPARATOR
+	// MENUITEM "Run Tiberian Sun",  40017
+	MENUITEM SEPARATOR
+	// MENUITEM SEPARATOR
+	MENUITEM "Quit",  40003
+}
+POPUP "Edit"
+{
+	MENUITEM "Undo\tCtrl+Z",  40169
+	MENUITEM "Redo\tCtrl+Y",  40170
+	MENUITEM SEPARATOR
+	MENUITEM "Copy\tCtrl+C",  40171
+	MENUITEM "Cut\tCtrl+X",  40172
+	MENUITEM "Copy whole map",  40109
+	MENUITEM "Paste\tCtrl+V",  40173
+	MENUITEM "Paste centered",  40110
+	MENUITEM SEPARATOR
+	MENUITEM "Map\tCtrl+M",  40040
+	MENUITEM "Basic\tCtrl+B",  40036
+	MENUITEM "Special flags\tCtrl+P",  40038
+	MENUITEM "Lighting\tCtrl+U",  40043
+	MENUITEM SEPARATOR
+	MENUITEM "Houses\tCtrl+H",  40039
+	MENUITEM SEPARATOR
+	MENUITEM "Trigger editor\tCtrl+R",  40151
+	MENUITEM "Batch trigger editor\tCtrl+Alt+R",  40168
+	MENUITEM "Tag editor\tCtrl+G",  40042
+	MENUITEM SEPARATOR
+	MENUITEM "Taskforces\tCtrl+T",  40139
+	MENUITEM "Scripts\tCtrl+Shift+C",  40150
+	MENUITEM "Teams\tCtrl+E",  40138
+	MENUITEM SEPARATOR
+	MENUITEM "AI Triggers\tCtrl+J",  40156
+	MENUITEM "AI Trigger enabling\tCtrl+K",  40048
+	MENUITEM SEPARATOR
+	MENUITEM "Local variables\tCtrl+Q",  40160
+	MENUITEM SEPARATOR
+	MENUITEM "Singleplayer settings\tCtrl+Shift+M",  40037
+	MENUITEM SEPARATOR
+	MENUITEM "INI editing\tCtrl+I",  40154
+	MENUITEM "CSF viewer\tCtrl+Alt+C",  40155
+	MENUITEM "Trigger Annotation\tCtrl+Alt+A",  40164
+}
+POPUP "Terrain"
+{
+	MENUITEM "Raise ground\tF5",  40053
+	MENUITEM "Lower ground\tF6",  40054
+	MENUITEM "Flatten ground\tF7",  40064
+	MENUITEM SEPARATOR
+	MENUITEM "Hide tileset\tF8",  40065
+	MENUITEM "Show every tileset\tF9",  40066
+	MENUITEM "Hide single field\tF10",  40072
+	MENUITEM "Show all fields\tF11",  40071
+	MENUITEM SEPARATOR
+	MENUITEM "Raise single tile (Be careful!)",  40062
+	MENUITEM "Lower single tile (Be careful!)",  40063
+}
+POPUP "Map tools"
+{
+	MENUITEM "Change map height",  40077
+	MENUITEM SEPARATOR
+	MENUITEM "Autocreate shores",  40096
+	MENUITEM "Autocreate LAT",  40152
+	MENUITEM "Smoothen water",  40153
+	MENUITEM "Measurement toolbox",  40163
+	// MENUITEM "Auto level using cliffs",  40085
+	MENUITEM SEPARATOR
+	MENUITEM "Paint cliff front\tF3",  40092
+	MENUITEM "Paint cliff back\tF4",  40093
+	 MENUITEM SEPARATOR
+	// MENUITEM "Search Object\tCtrl+Shift+Q",  40131
+	// MENUITEM "Search Next Object\tCtrl+Shift+W",  40132
+	// MENUITEM "Search Waypoint\tCtrl+W",  40133
+	MENUITEM "Global Search\tCtrl+Shift+F", 40134
+	MENUITEM SEPARATOR
+	MENUITEM "Tool Scripts",  40135
+	MENUITEM "Lua Script Console\tCtrl+Alt+S",  40158
+	MENUITEM SEPARATOR
+	MENUITEM "Map Renderer\tCtrl+Shift+R",  40165
+	MENUITEM SEPARATOR
+	MENUITEM "Delete Objects",  40136
+}
+
+POPUP "Options"
+{
+	MENUITEM "Settings",  40004
+	MENUITEM "Show Minimap\tF2",  30107
+	// MENUITEM "Easy mode",  40023
+	MENUITEM "Sounds",  40118
+	MENUITEM "Show Building Outline",  40123
+	MENUITEM "Disable Auto Shore\tCtrl+A",  40104
+	MENUITEM "Disable Auto LAT\tCtrl+L",  40105
+	MENUITEM "Disable Auto Connect Wall",  30110
+    // MENUITEM "Disable Slope Correction",  40120
+	MENUITEM "Select Auto Shore Type",  40157
+	MENUITEM "Show Object View Cameo",  40159
+	MENUITEM "Preferences\tCtrl+Shift+P",  40162
+}
+
+POPUP "Layers"
+{
+	MENUITEM "Reset Default\tCtrl+0",  30050
+	MENUITEM SEPARATOR
+	MENUITEM "Structures\tCtrl+1",  30000
+	MENUITEM "Infantries\tCtrl+2",  30001
+	MENUITEM "Units\tCtrl+3",  30002
+	MENUITEM "Aircrafts\tCtrl+4",  30003
+	MENUITEM SEPARATOR
+	MENUITEM "Overlays\tCtrl+5",  30008
+	MENUITEM "Terrains\tCtrl+6",  30009
+	MENUITEM "Smudges\tCtrl+7",  30010
+	MENUITEM SEPARATOR
+	MENUITEM "Basenodes\tCtrl+8",  30004
+	MENUITEM "Basenode Index\tCtrl+9",  30013
+	MENUITEM "Waypoints\tAlt+0",  30005
+	MENUITEM "Celltags\tAlt+1",  30006
+	MENUITEM "Tubes\tAlt+2",  30011
+	MENUITEM SEPARATOR
+	MENUITEM "MoneyOnMap\tAlt+3",  30007
+	MENUITEM "Bounds\tAlt+4",  30012
+	MENUITEM "Veterancy\tAlt+5",  30021
+	MENUITEM "Rock Cells\tAlt+6",  30014
+	MENUITEM "Shadows\tAlt+7",  30022
+	MENUITEM "AlphaImages\tAlt+8",  30023
+	MENUITEM "Annotations\tAlt+9",  30024
+	MENUITEM "Damage Fires\tAlt+Num0",  30025
+	MENUITEM SEPARATOR
+	MENUITEM "Structures Filter",  30015
+	MENUITEM "Infantries Filter",  30016
+	MENUITEM "Units Filter",  30017
+	MENUITEM "Aircrafts Filter",  30018
+	MENUITEM "Basenodes Filter",  30019
+	MENUITEM "CellTags Filter",  30020
+}
+POPUP "Lighting"
+{
+	MENUITEM "No Lighting", 31000
+	MENUITEM "Normal", 31001
+	MENUITEM "Lightning Storm", 31002
+	MENUITEM "Dominator", 31003
+}
+POPUP "Property brush"
+{
+	MENUITEM "Auto apply Buildings", 32001
+	MENUITEM "Auto apply Infantries", 32002
+	MENUITEM "Auto apply Vehicles", 32003
+	MENUITEM "Auto apply Aircrafts", 32000	
+}
+POPUP "Paste Options"
+{
+	MENUITEM "Paste All",  34050
+	MENUITEM "Reset Default",  34053
+	MENUITEM "Overriding",  34051
+	MENUITEM SEPARATOR
+	MENUITEM "Paste Ground", 34001
+	MENUITEM "Paste Overlay", 34002
+	MENUITEM SEPARATOR
+	MENUITEM "Paste Buildings", 34003
+	MENUITEM "Paste Infantries", 34004
+	MENUITEM "Paste Vehicles", 34005
+	MENUITEM "Paste Aircrafts", 34006
+	MENUITEM SEPARATOR
+	MENUITEM "Paste Terrains", 34007
+	MENUITEM "Paste Smudges", 34008
+	MENUITEM SEPARATOR
+	MENUITEM "Show Outline",  34052
+}
+POPUP "Online"
+{
+	MENUITEM "FA2sp Github Page",  33000
+	MENUITEM "FA2sp HDM Edition Github Page",  33001
+	MENUITEM "Phobos Documentation Page",  33002
+	MENUITEM "PPM Forum MainPage",  33003
+	MENUITEM "ModEnc MainPage",  33004
+	MENUITEM "RA2 Map Guide (Chinese)",  33005
+}
+POPUP "Help"
+{
+	// MENUITEM "Manual\tF1",  57670
+	// MENUITEM SEPARATOR
+	MENUITEM "Info",  40006
+	MENUITEM "Credits",  40075
+	MENUITEM "Tip of the day",  40022
+}
+}

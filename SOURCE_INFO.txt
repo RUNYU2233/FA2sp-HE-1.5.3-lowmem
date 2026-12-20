@@ -1,0 +1,17 @@
+FA2sp — HDM Edition 1.5.3 (Low-Memory Rendering Fork) — source provenance
+=========================================================================
+Upstream : https://github.com/handama/FA2sp
+Tag      : HE_1.5.3 (release 2026-10-01)
+Commit   : 9fae21e
+Base     : snapshot fetched 2026-11-28, modified locally afterwards
+
+Third-party source trees vendored in this repository at the versions pinned
+by HE_1.5.3 (previously git submodules):
+  FA2pp     885436b69eae8ada47a2c71fe65b2fab942d4e66  (secsome/FA2pp)
+  MFC42     d9c904c3405bd8735dbba258f06bd1aadcc41cc8  (secsome/MFC42)
+  lexilla   2cd3f48fb489d6a7e991d36086353f8632cf5f84  (ScintillaOrg/lexilla)
+  scintilla 46c81bbe22291a6687916ed064a2a803c8be589f  (mirror/scintilla)
+
+License  : AGPL-3.0 (see LICENSE)
+Build    : FA2sp.sln / FA2sp.vcxproj  (VS2022, v143, /std:c++20, Win32)
+           or: python tools/local_build.py --config release --jobs 8
